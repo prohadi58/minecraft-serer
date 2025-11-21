@@ -1,0 +1,2 @@
+# minecraft-serer
+hgrs
